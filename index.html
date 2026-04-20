@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dips Cafe | Premium Coffee & Desserts in Dubai</title>
+    <meta name="description" content="A taste of elegance in Dubai. Premium coffee, artisan desserts, and unforgettable brunch experiences.">
+    
+    <!-- Google Fonts: Outfit for clean modern UI & Playfair Display for elegant headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand font-playfair fw-bold" href="#hero">Dips Cafe.</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars fs-3 text-dark"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-medium">
+                    <li class="nav-item"><a class="nav-link px-3" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#specials">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex mt-3 mt-lg-0 align-items-center gap-3">
+                    <a href="#reservation" class="btn btn-brand-primary rounded-0 px-4 py-2 fw-medium">Reserve a Table</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Base Sections Placeholders -->
+    <!-- Hero Section -->
+    <section id="hero" class="min-vh-100 position-relative d-flex align-items-center justify-content-center">
+        <!-- Background Image with Overlay -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-image" style="background-image: url('images/hero_cafe.png'); background-size: cover; background-position: center; z-index: -2;"></div>
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50" style="z-index: -1;"></div>
+        
+        <div class="container text-center text-white mt-5 px-3">
+            <h1 class="display-3 font-playfair fw-bold mb-3 animate-fade-up">A Taste of Elegance in Dubai</h1>
+            <p class="lead mb-5 fw-light animate-fade-up" style="animation-delay: 0.2s;">Premium coffee, artisan desserts, and unforgettable brunch experiences.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center animate-fade-up" style="animation-delay: 0.4s;">
+                <a href="#menu" class="btn btn-outline-light rounded-0 px-4 py-3 fw-medium text-uppercase ls-1">Explore Menu</a>
+                <a href="#reservation" class="btn btn-brand-primary rounded-0 px-4 py-3 fw-medium text-uppercase ls-1 border-0">Reserve a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-6 bg-cream text-espresso">
+        <div class="container">
+            <div class="row align-items-center gx-lg-5">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="position-relative px-4 px-lg-0">
+                        <img src="images/gallery_interior.png" alt="Cafe Interior" class="img-fluid rounded-1 shadow-lg w-100" style="object-fit: cover; height: 500px;">
+                        <div class="position-absolute bottom-0 end-0 bg-white p-4 shadow-sm translate-middle-y me-lg-n4 d-none d-lg-block border-start border-3 border-dark">
+                            <h3 class="font-playfair mb-0 text-espresso text-center">Since<br>2026</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="text-uppercase ls-2 text-coffee fw-bold small mb-2 d-block">Our Philosophy</span>
+                    <h2 class="display-5 font-playfair fw-bold mb-4">Crafting moments over perfect coffee.</h2>
+                    <p class="lead fw-light mb-4 text-muted">Located in the vibrant heart of Dubai, Dips Cafe is your sanctuary for relaxation, connection, and culinary excellence.</p>
+                    <p class="text-secondary mb-4">We believe in the power of ethically sourced, high-quality beans and fresh, organic ingredients. From our meticulous espresso pours to our artisan desserts baked daily, every detail is considered to provide you with an unforgettable luxury cafe experience.</p>
+                    <a href="#menu" class="text-espresso fw-bold text-decoration-none pb-1 border-bottom border-2 border-dark text-uppercase ls-1 hover-opacity">Discover our menu <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Menu Section -->
+    <section id="menu" class="py-6">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-uppercase ls-2 text-coffee fw-bold small mb-2 d-block">Taste The Excellence</span>
+                <h2 class="display-5 font-playfair fw-bold mb-3">Our Signature Menu</h2>
+                <div class="divider bg-coffee mx-auto mb-4" style="width: 60px; height: 2px;"></div>
+                <p class="lead text-muted mx-auto" style="max-width: 600px;">Carefully curated selections to satisfy your cravings, from artisanal blends to gourmet bites.</p>
+            </div>
+
+            <!-- Menu Navigation (Tabs) -->
+            <ul class="nav nav-pills mb-5 justify-content-center custom-nav-pills" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active px-4 py-2 rounded-pill fw-medium text-uppercase ls-1 border-0" id="pills-coffee-tab" data-bs-toggle="pill" data-bs-target="#pills-coffee" type="button" role="tab">Coffee</button>
+                </li>
+                <li class="nav-item mx-2" role="presentation">
+                    <button class="nav-link px-4 py-2 rounded-pill fw-medium text-uppercase ls-1 border-0" id="pills-breakfast-tab" data-bs-toggle="pill" data-bs-target="#pills-breakfast" type="button" role="tab">Breakfast</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link px-4 py-2 rounded-pill fw-medium text-uppercase ls-1 border-0" id="pills-desserts-tab" data-bs-toggle="pill" data-bs-target="#pills-desserts" type="button" role="tab">Desserts</button>
+                </li>
+            </ul>
+
+            <!-- Menu Content -->
+            <div class="tab-content" id="pills-tabContent">
+                <!-- Coffee -->
+                <div class="tab-pane fade show active" id="pills-coffee" role="tabpanel" tabindex="0">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-5">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity">
+                                <h5 class="font-playfair fw-bold mb-0">Signature Espresso</h5>
+                                <span class="fw-bold text-coffee">25 AED</span>
+                            </div>
+                            <p class="text-muted small">Rich, full-bodied single origin roast.</p>
+
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Velvet Cappuccino</h5>
+                                <span class="fw-bold text-coffee">30 AED</span>
+                            </div>
+                            <p class="text-muted small">Espresso with perfectly steamed silky milk.</p>
+
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Dips Latte</h5>
+                                <span class="fw-bold text-coffee">32 AED</span>
+                            </div>
+                            <p class="text-muted small">Our house special latte with a hint of vanilla.</p>
+
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Flat White</h5>
+                                <span class="fw-bold text-coffee">28 AED</span>
+                            </div>
+                            <p class="text-muted small">Double ristretto with microfoam.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Breakfast -->
+                <div class="tab-pane fade" id="pills-breakfast" role="tabpanel" tabindex="0">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-5">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity">
+                                <h5 class="font-playfair fw-bold mb-0">Avocado Toast</h5>
+                                <span class="fw-bold text-coffee">55 AED</span>
+                            </div>
+                            <p class="text-muted small">Mashed avocado, poached egg, microgreens on sourdough.</p>
+                            
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Ricotta Pancakes</h5>
+                                <span class="fw-bold text-coffee">60 AED</span>
+                            </div>
+                            <p class="text-muted small">Fluffy pancakes with fresh berries and maple syrup.</p>
+                            
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Truffle Omelette</h5>
+                                <span class="fw-bold text-coffee">65 AED</span>
+                            </div>
+                            <p class="text-muted small">Organic eggs, wild mushrooms, and black truffle oil.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Desserts -->
+                <div class="tab-pane fade" id="pills-desserts" role="tabpanel" tabindex="0">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-5">
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity">
+                                <h5 class="font-playfair fw-bold mb-0">Classic Cheesecake</h5>
+                                <span class="fw-bold text-coffee">45 AED</span>
+                            </div>
+                            <p class="text-muted small">New York style with berry compote.</p>
+                            
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Dark Chocolate Cake</h5>
+                                <span class="fw-bold text-coffee">50 AED</span>
+                            </div>
+                            <p class="text-muted small">Valrhona chocolate layered cake with ganache.</p>
+                            
+                            <div class="d-flex justify-content-between align-items-baseline mb-2 border-bottom border-secondary pb-2 hover-opacity mt-4">
+                                <h5 class="font-playfair fw-bold mb-0">Artisan Croissant</h5>
+                                <span class="fw-bold text-coffee">35 AED</span>
+                            </div>
+                            <p class="text-muted small">Freshly baked butter croissant with almond cream.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="javascript:void(0);" onclick="alert('Full Menu PDF downloading... (Demo feature)')" class="btn btn-outline-dark rounded-0 px-4 py-2 fw-medium text-uppercase ls-1">Download Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specials Section -->
+    <section id="specials" class="py-6 bg-dark-espresso">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-uppercase ls-2 text-coffee fw-bold small mb-2 d-block">Chef's Recommendations</span>
+                <h2 class="display-5 font-playfair fw-bold mb-3 text-white">Featured Specials</h2>
+                <div class="divider bg-coffee mx-auto mb-4" style="width: 60px; height: 2px;"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card bg-transparent border-0 h-100 special-card animate-fade-up">
+                        <div class="overflow-hidden rounded-1">
+                            <img src="images/coffee_pour.png" class="card-img-top card-img-hover" alt="Signature Espresso">
+                        </div>
+                        <div class="card-body px-0 text-center text-white">
+                            <h4 class="font-playfair fw-bold">Artisan Pour Over</h4>
+                            <p class="small text-white-50">Experience the pure notes of our single-origin Ethiopian beans.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-transparent border-0 h-100 special-card animate-fade-up" style="animation-delay: 0.2s;">
+                        <div class="overflow-hidden rounded-1">
+                            <img src="images/avocado_toast.png" class="card-img-top card-img-hover" alt="Avocado Toast">
+                        </div>
+                        <div class="card-body px-0 text-center text-white">
+                            <h4 class="font-playfair fw-bold">Gourmet Avocado</h4>
+                            <p class="small text-white-50">Our signature breakfast choice with organic eggs and sourdough.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-transparent border-0 h-100 special-card animate-fade-up" style="animation-delay: 0.4s;">
+                        <div class="overflow-hidden rounded-1">
+                            <img src="images/cheesecake.png" class="card-img-top card-img-hover" alt="Premium Cheesecake">
+                        </div>
+                        <div class="card-body px-0 text-center text-white">
+                            <h4 class="font-playfair fw-bold">Berry Cheesecake</h4>
+                            <p class="small text-white-50">Decadent, creamy white chocolate cheesecake with mixed berries.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-6 bg-cream">
+        <div class="container-fluid px-0">
+            <div class="row g-0">
+                <div class="col-md-6 col-lg-3">
+                    <img src="images/gallery_interior.png" alt="Interior" class="img-fluid w-100 gallery-img">
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="images/coffee_pour.png" alt="Coffee" class="img-fluid w-100 gallery-img">
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="images/avocado_toast.png" alt="Food" class="img-fluid w-100 gallery-img">
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="images/cheesecake.png" alt="Desserts" class="img-fluid w-100 gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-6">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <span class="text-uppercase ls-2 text-coffee fw-bold small mb-2 d-block">Join Us</span>
+                        <h2 class="display-5 font-playfair fw-bold mb-3">Reserve a Table</h2>
+                        <div class="divider bg-coffee mx-auto mb-4" style="width: 60px; height: 2px;"></div>
+                    </div>
+                    
+                    <form id="reservationForm" class="row g-4 p-4 p-md-5 bg-white shadow-sm rounded-1 border border-light">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-uppercase ls-1">Name</label>
+                            <input type="text" class="form-control form-control-lg rounded-0 border-dark custom-input" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-uppercase ls-1">Email</label>
+                            <input type="email" class="form-control form-control-lg rounded-0 border-dark custom-input" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-uppercase ls-1">Phone</label>
+                            <input type="tel" class="form-control form-control-lg rounded-0 border-dark custom-input" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-uppercase ls-1">Date</label>
+                            <input type="date" class="form-control form-control-lg rounded-0 border-dark custom-input" required>
+                        </div>
+                        <div class="col-md-12">
+                            <label class="form-label small fw-bold text-uppercase ls-1">Number of Guests</label>
+                            <select class="form-select form-select-lg rounded-0 border-dark custom-input" required>
+                                <option value="1">1 Person</option>
+                                <option value="2" selected>2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mt-5 text-center">
+                            <button type="submit" class="btn btn-brand-primary rounded-0 px-5 py-3 fw-bold text-uppercase ls-1 w-100 w-md-auto">Confirm Reservation</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="py-6 bg-dark-espresso text-white">
+        <div class="container">
+            <div class="row align-items-center gx-lg-5">
+                <div class="col-lg-5 mb-5 mb-lg-0 text-center text-lg-start">
+                    <h2 class="display-5 font-playfair fw-bold mb-4">Visit Us</h2>
+                    <p class="lead fw-light text-white-50 mb-5">Experience Dubai's finest coffee in an atmosphere designed for comfort and elegance.</p>
+                    
+                    <div class="mb-4">
+                        <h5 class="text-uppercase ls-1 small fw-bold text-coffee mb-2">Location</h5>
+                        <p class="mb-0">Downtown Dubai, Boulevard Plaza</p>
+                        <p>Dubai, United Arab Emirates</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="text-uppercase ls-1 small fw-bold text-coffee mb-2">Hours</h5>
+                        <p class="mb-0">Weekdays: 7:00 AM - 10:00 PM</p>
+                        <p>Weekends: 8:00 AM - 11:00 PM</p>
+                    </div>
+
+                    <div>
+                        <h5 class="text-uppercase ls-1 small fw-bold text-coffee mb-2">Contact</h5>
+                        <p class="mb-0">+971 4 123 4567</p>
+                        <p>hello@dipscafe.ae</p>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <!-- Google Maps Embed -->
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.178553641777!2d55.27218731500645!3d25.19720188389658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43348a67e24b%3A0xff45e502e1ceb7e2!2sBurj%20Khalifa!5e0!3m2!1sen!2sae!4v1620138244101!5m2!1sen!2sae" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h3 class="font-playfair fw-bold mb-4">Dips Cafe.</h3>
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-white hover-opacity fs-5"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-white hover-opacity fs-5"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="text-white hover-opacity fs-5"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p class="text-white-50 small mb-2">&copy; 2026 Dips Cafe Dubai. All Rights Reserved.</p>
+            <p class="text-white-50 small mb-0">Demo website concept created by Umar Farooq – Web Developer</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

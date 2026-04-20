@@ -1,0 +1,178 @@
+/* Dips Cafe - Premium Theme */
+:root {
+    /* Color Palette */
+    --color-cream: #F8F5F2;
+    --color-beige: #E6DCD3;
+    --color-coffee-light: #C4A484;
+    --color-coffee: #6F4E37;
+    --color-espresso: #2C1E16;
+    --color-white: #FFFFFF;
+    
+    /* Typography */
+    --font-primary: 'Outfit', sans-serif;
+    --font-secondary: 'Playfair Display', serif;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px; /* Offset for sticky navbar to prevent overlapping */
+}
+
+/* Typography Utility Classes */
+.font-playfair {
+    font-family: var(--font-secondary);
+}
+
+.text-espresso {
+    color: var(--color-espresso) !important;
+}
+
+.text-coffee {
+    color: var(--color-coffee) !important;
+}
+
+/* Navbar Enhancements */
+.navbar {
+    background-color: rgba(248, 245, 242, 0.95);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    padding: 1.5rem 0;
+}
+
+.navbar.scrolled {
+    padding: 0.8rem 0;
+    box-shadow: 0 4px 20px rgba(44, 30, 22, 0.05);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    color: var(--color-espresso) !important;
+}
+
+.nav-link {
+    color: var(--color-espresso) !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1px;
+    background-color: var(--color-coffee);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 60%;
+}
+
+/* Buttons */
+.btn-brand-primary {
+    background-color: var(--color-espresso);
+    color: var(--color-cream) !important;
+    border: 1px solid var(--color-espresso);
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.btn-brand-primary:hover {
+    background-color: transparent;
+    color: var(--color-espresso) !important;
+}
+
+/* Custom Spacing & Utilities */
+.py-5 { padding-top: 5rem !important; padding-bottom: 5rem !important; }
+.py-6 { padding-top: 7rem !important; padding-bottom: 7rem !important; }
+.bg-cream { background-color: var(--color-cream) !important; }
+.bg-dark-espresso { background-color: var(--color-espresso) !important; color: var(--color-cream); }
+.ls-1 { letter-spacing: 1px; }
+.ls-2 { letter-spacing: 2px; }
+
+/* Menu Tabs */
+.custom-nav-pills .nav-link {
+    color: var(--color-espresso);
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+.custom-nav-pills .nav-link:hover {
+    color: var(--color-coffee);
+}
+.custom-nav-pills .nav-link.active {
+    background-color: var(--color-espresso);
+    color: var(--color-cream);
+}
+
+/* Image Hover Effects */
+.card-img-hover {
+    transition: transform 0.6s ease;
+    object-fit: cover;
+    height: 300px;
+}
+.special-card:hover .card-img-hover {
+    transform: scale(1.05);
+}
+.hover-opacity {
+    transition: opacity 0.3s;
+}
+.hover-opacity:hover {
+    opacity: 0.7;
+}
+
+/* Gallery & Forms */
+.gallery-img {
+    height: 400px;
+    object-fit: cover;
+    transition: filter 0.3s;
+    filter: brightness(0.8);
+}
+.gallery-img:hover {
+    filter: brightness(1);
+}
+
+.custom-input {
+    background-color: transparent !important;
+}
+.custom-input:focus {
+    box-shadow: none !important;
+    border-color: var(--color-coffee) !important;
+}
+
+/* Animations */
+.animate-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.animate-fade-up.visible {
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Placeholder for sections */
+.placeholder-section {
+    min-height: 50vh;
+}
